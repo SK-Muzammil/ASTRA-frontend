@@ -1,0 +1,11 @@
+{
+  "name": "astra-resource-platform",
+  "version": "2.0.0",
+  "description": "ASTRA — The operating system for the circular economy.",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

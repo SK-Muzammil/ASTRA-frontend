@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ASTRA — The operating system for the circular economy. Evaluate material intelligence, environmental impact, and discovery paths.">
+  <title>Astra | Resource Intelligence Platform</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar - Arc Browser / Linear Style -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="logo-container">
+          <div class="logo-icon">A</div>
+          <span class="logo-text">Astra</span>
+        </div>
+        
+        <nav class="sidebar-nav">
+          <a class="nav-item active" data-target="workspace-page">
+            <svg viewBox="0 0 24 24"><path d="M4 5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5zm10 0a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5zM4 16a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3zm10-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-6z"/></svg>
+            Workspace
+          </a>
+          <a class="nav-item" data-target="marketplace-page">
+            <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/><circle cx="8" cy="6" r="1.5"/><circle cx="16" cy="12" r="1.5"/><circle cx="10" cy="18" r="1.5"/></svg>
+            Global Exchange
+          </a>
+          <a class="nav-item" data-target="analytics-page">
+            <svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Circular Analytics
+          </a>
+          <a class="nav-item" data-target="diy-page">
+            <svg viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            DIY Guide
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="theme-toggle-container">
+          <span class="theme-label">Executive Mode</span>
+          <button id="theme-toggle" class="theme-toggle-btn">
+            <svg id="theme-icon-light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke-linecap="round"/></svg>
+            Dark Mode
+          </button>
+        </div>
+        
+        <div class="user-profile">
+          <div class="avatar">HQ</div>
+          <div class="user-info">
+            <span class="user-name">Climate Tech HQ</span>
+            <span class="user-role">Enterprise Admin</span>
+          </div>
+        </div>
+        
+        <div class="system-status">
+          <div class="status-dot"></div>
+          Astra Core Online
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- WORKSPACE PAGE -->
+      <section id="workspace-page" class="page-section active">
+        <!-- Hero Banner -->
+        <header class="hero">
+          <div class="hero-content">
+            <span class="hero-tag">Astra OS v2.0</span>
+            <h1 class="hero-title">Every Material Has A Future.</h1>
+            <p class="hero-subtitle">
+              ASTRA identifies materials, evaluates environmental impact, discovers opportunities, and recommends the highest-value path for every item.
+            </p>
+          </div>
+          
+          <!-- Interactive Visual Flow -->
+          <div class="hero-visual">
+            <div class="pipeline-flow">
+              <div class="pipeline-step">
+                <div class="step-icon-wrapper">
+                  <svg viewBox="0 0 24 24"><path d="M19 11H5m14 0a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2m14 0V9a2 2 0 0 0-2-2M5 11V9a2 2 0 0 1 2-2m10 0V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2m10 0H7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="step-label">Material</span>
+              </div>
+              <div class="pipeline-connector"></div>
+              <div class="pipeline-step">
+                <div class="step-icon-wrapper">
+                  <svg viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l.707.707m2.808 13.066a6 6 0 1 1 4.284 0l-.83 2.155a1 1 0 0 1-1.859 0l-.83-2.155z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="step-label">Intelligence</span>
+              </div>
+              <div class="pipeline-connector to-opportunity"></div>
+              <div class="pipeline-step">
+                <div class="step-icon-wrapper">
+                  <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="step-label">Opportunity</span>
+              </div>
+              <div class="pipeline-connector to-impact"></div>
+              <div class="pipeline-step">
+                <div class="step-icon-wrapper">
+                  <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="step-label">Impact</span>
+              </div>
+            </div>
+
+            <!-- Floating Enterprise Telemetry Cards -->
+            <div class="floating-cards-container">
+              <div class="floating-telemetry-card">
+                <div class="telemetry-header">
+                  <span class="telemetry-title">Active Stream</span>
+                  <span class="telemetry-badge green">Scanning</span>
+                </div>
+                <span class="telemetry-value">PLA Bioplastic</span>
+                <span class="telemetry-desc">Market demand: +12% this quarter</span>
+              </div>
+              
+              <div class="floating-telemetry-card">
+                <div class="telemetry-header">
+                  <span class="telemetry-title">Resource Yield</span>
+                  <span class="telemetry-badge cyan">Optimal</span>
+                </div>
+                <span class="telemetry-value">92.4% Recovery</span>
+                <span class="telemetry-desc">Safety Index score: High</span>
+              </div>
+              
+              <div class="floating-telemetry-card">
+                <div class="telemetry-header">
+                  <span class="telemetry-title">Global Index</span>
+                  <span class="telemetry-badge purple">Scarcity Level</span>
+                </div>
+                <span class="telemetry-value">Critical (8.9/10)</span>
+                <span class="telemetry-desc">Lithium Cobalt Oxides</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Material Scanner Panel -->
+        <section class="scanner-section">
+          <h2 class="section-title">Resource Workspace</h2>
+          <div class="scanner-container">
+            <div class="scanner-left">
+              <!-- Upload Dropzone -->
+              <div id="scanner-dropzone" class="dropzone">
+                <div class="dropzone-icon">
+                  <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5l5-5 5 5m-5-5v12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="dropzone-text">
+                  <span class="dropzone-main-text">Analyze physical material</span>
+                  <span class="dropzone-sub-text">Drag and drop files here, or use active inputs</span>
+                </div>
+                <div class="dropzone-actions" style="margin-top: 14px; display: flex; gap: 10px; z-index: 10;">
+                  <button type="button" id="camera-scan-trigger" class="btn-secondary" style="padding: 8px 16px; font-size: 12px; height: auto; width: auto; font-weight: 600;">
+                    <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; stroke: currentColor; fill: none; vertical-align: middle; margin-right: 4px; display: inline-block;"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    Scan with Camera
+                  </button>
+                  <button type="button" id="browse-files-trigger" class="btn-primary" style="padding: 8px 16px; font-size: 12px; height: auto; width: auto; font-weight: 600;">
+                    Browse Files
+                  </button>
+                </div>
+                <input type="file" id="file-input" style="display: none;" accept="image/*" multiple>
+              </div>
+
+              <!-- Quick Selection Grid -->
+              <div class="materials-select-container">
+                <span class="telemetry-title">Sample Enterprise Streams</span>
+                <div class="materials-grid">
+                  <div class="material-card" data-material="lithium">
+                    <div class="material-card-icon">🔋</div>
+                    <div class="material-card-info">
+                      <span class="material-card-name">Lithium battery</span>
+                      <span class="material-card-type">E-Waste / Energy</span>
+                    </div>
+                  </div>
+                  
+                  <div class="material-card" data-material="copper">
+                    <div class="material-card-icon">⚡</div>
+                    <div class="material-card-info">
+                      <span class="material-card-name">Copper Cable</span>
+                      <span class="material-card-type">Industrial Scrap</span>
+                    </div>
+                  </div>
+                  
+                  <div class="material-card" data-material="pet">
+                    <div class="material-card-icon">🥤</div>
+                    <div class="material-card-info">
+                      <span class="material-card-name">PET Plastic Bottles</span>
+                      <span class="material-card-type">Polymer Stream</span>
+                    </div>
+                  </div>
+                  
+                  <div class="material-card" data-material="solar">
+                    <div class="material-card-icon">☀️</div>
+                    <div class="material-card-info">
+                      <span class="material-card-name">Solar Panel Core</span>
+                      <span class="material-card-type">Silicon Photovoltaic</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Animated Scanner Right Screen -->
+            <div id="scanner-display-box" class="scanner-right">
+              <div class="scanner-mesh"></div>
+              <div class="laser-line"></div>
+              <div class="scanner-display">
+                <div class="scan-target">
+                  <div class="scan-corners"></div>
+                  <span id="scan-icon">🔍</span>
+                </div>
+                <div class="scan-status-text" id="scan-status">Ready to Scan</div>
+                <p class="hero-subtitle" id="scan-help-text" style="max-width: 320px;">
+                  Select a material stream or drop a telemetry capture to begin analysis.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Material Journey Timeline (Requirement 3) -->
+        <div id="journey-timeline-block" class="journey-timeline-card" style="display:none;">
+          <span class="telemetry-title">Active Material Journey Flow</span>
+          <div class="journey-timeline-steps">
+            <div class="journey-step" id="j-step-waste">
+              <div class="journey-dot">01</div>
+              <span class="journey-label">Waste</span>
+            </div>
+            <div class="journey-step" id="j-step-analysis">
+              <div class="journey-dot">02</div>
+              <span class="journey-label">Analysis</span>
+            </div>
+            <div class="journey-step" id="j-step-safety">
+              <div class="journey-dot">03</div>
+              <span class="journey-label">Safety</span>
+            </div>
+            <div class="journey-step" id="j-step-value">
+              <div class="journey-dot">04</div>
+              <span class="journey-label">Value</span>
+            </div>
+            <div class="journey-step" id="j-step-recommendation">
+              <div class="journey-dot">05</div>
+              <span class="journey-label">Decision</span>
+            </div>
+            <div class="journey-step" id="j-step-impact">
+              <div class="journey-dot">06</div>
+              <span class="journey-label">Impact</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard Bento Grid (Requirement 1, 2, 4, 5, 6) -->
+        <section id="dashboard-reveal" class="dashboard-reveal">
+          
+          <!-- Batch Processing Panel -->
+          <div id="batch-processing-card" class="bento-card col-span-3 batch-processing-card" style="display: none; margin-bottom: 24px;">
+            <div class="card-header-clean">
+              <div class="card-title-group">
+                <div class="card-title-icon">
+                  <svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h3 class="card-title-clean">Batch Resource Processing</h3>
+                  <span class="card-subtitle-clean">Multiple Material Streams Queue</span>
+                </div>
+              </div>
+              <span class="telemetry-badge purple" id="batch-count-badge">0 Files Loaded</span>
+            </div>
+
+            <!-- Batch Statistics Summary -->
+            <div class="batch-summary-strip" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; border-bottom: 1px solid var(--border-color); padding-bottom: 16px;">
+              <div class="fin-metric-box">
+                <span class="fin-label">Aggregate Value</span>
+                <span class="fin-value" id="batch-total-value">₹0.00</span>
+              </div>
+              <div class="fin-metric-box">
+                <span class="fin-label">Avg Circular Score</span>
+                <span class="fin-value" id="batch-avg-score">0 / 100</span>
+              </div>
+              <div class="fin-metric-box">
+                <span class="fin-label">Total CO2 Credit</span>
+                <span class="fin-value" id="batch-total-co2">0.0 kg</span>
+              </div>
+              <div class="fin-metric-box">
+                <span class="fin-label">Risk Profile</span>
+                <span class="fin-value" id="batch-risk-profile" style="color: var(--accent-emerald);">Optimal</span>
+              </div>
+            </div>
+
+            <div class="batch-items-list" id="batch-items-list" style="display: flex; flex-direction: column; gap: 10px; margin-top: 8px;">
+              <!-- Dynamically loaded batch items -->
+            </div>
+          </div>
+
+          <div class="bento-grid">
+            
+            <!-- Centerpiece: AI Decision Engine (Requirement 2) -->
+            <article class="bento-card col-span-2 decision-engine-card">
+              <div class="card-header-clean">
+                <div class="card-title-group">
+                  <div class="card-title-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zm0 18l-10-5 10 5 10-5-10 5zm0-6l-10-5 10 5 10-5-10 5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="card-title-clean">Astra Decision Engine</h3>
+                    <span class="card-subtitle-clean">AI Optimization Path</span>
+                  </div>
+                </div>
+                <span class="telemetry-badge green">Automated</span>
+              </div>
+              
+              <div class="recommendation-banner">
+                <div class="rec-action-label">
+                  <span class="rec-action-lbl-txt">Recommended Path</span>
+                  <span class="rec-action-value" id="rec-action-title">Send to Certified Recycler</span>
+                </div>
+                <div class="options-badges">
+                  <span class="option-badge" id="opt-diy">DIY</span>
+                  <span class="option-badge" id="opt-sell">Sell</span>
+                  <span class="option-badge" id="opt-agency">Send To Agency</span>
+                </div>
+              </div>
+
+              <div class="decision-details-grid">
+                <div class="detail-item">
+                  <div class="detail-label-group">
+                    <div class="detail-icon">
+                      <svg viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <span class="detail-label">Reasoning</span>
+                  </div>
+                  <span class="detail-val" id="rec-reason">Lithium battery detected. Highly hazardous content requires specialized processing.</span>
+                </div>
+                
+                <div class="detail-item">
+                  <div class="detail-label-group">
+                    <div class="detail-icon">
+                      <svg viewBox="0 0 24 24"><path d="M12 3v19M5 12h14" stroke-linecap="round"/></svg>
+                    </div>
+                    <span class="detail-label">Environmental Benefit</span>
+                  </div>
+                  <span class="detail-val" id="rec-env-benefit">Prevents toxic cobalt and lithium leakage in municipal landfills.</span>
+                </div>
+                
+                <div class="detail-item">
+                  <div class="detail-label-group">
+                    <div class="detail-icon">
+                      <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <span class="detail-label">Safety Assessment</span>
+                  </div>
+                  <span class="detail-val" id="rec-safety">High Risk: Thermal runaway potential. Specialized storage necessary.</span>
+                </div>
+                
+                <div class="detail-item">
+                  <div class="detail-label-group">
+                    <div class="detail-icon">
+                      <svg viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.67 2.585 1.604M12 8V6m0 12v2m0-12c-1.11 0-2.08.67-2.585 1.604M12 18c-1.11 0-2.08-.67-2.585-1.604M12 18V16m-4-2H5" stroke-linecap="round"/></svg>
+                    </div>
+                    <span class="detail-label">Economic Value</span>
+                  </div>
+                  <span class="detail-val eco-value" id="rec-economic-val">₹120</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Circular Economy Score (Requirement 4) -->
+            <article class="bento-card circular-score-card">
+              <div class="card-header-clean">
+                <div class="card-title-group">
+                  <div class="card-title-icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 1 1 21.27 8H18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="card-title-clean">Astra Score</h3>
+                    <span class="card-subtitle-clean">Circular Performance Index</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="circular-score-wrapper">
+                <div class="radial-progress-container">
+                  <svg class="radial-svg" viewBox="0 0 160 160">
+                    <defs>
+                      <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="var(--accent-emerald)" />
+                        <stop offset="100%" stop-color="var(--accent-cyan)" />
+                      </linearGradient>
+                    </defs>
+                    <circle class="radial-bg" cx="80" cy="80" r="70" />
+                    <circle id="radial-bar" class="radial-bar" cx="80" cy="80" r="70" />
+                  </svg>
+                  <div class="radial-score-text">
+                    <span class="score-number" id="circular-score-num">89</span>
+                    <span class="score-max">/ 100</span>
+                  </div>
+                </div>
+                
+                <div class="score-metrics-list">
+                  <div class="score-metric-row">
+                    <div class="score-metric-info">
+                      <span class="score-metric-label">Environmental Impact</span>
+                      <span class="score-metric-val" id="metric-env">85%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-fill" id="fill-env"></div></div>
+                  </div>
+                  
+                  <div class="score-metric-row">
+                    <div class="score-metric-info">
+                      <span class="score-metric-label">Reusability</span>
+                      <span class="score-metric-val" id="metric-reusable">90%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-fill" id="fill-reusable"></div></div>
+                  </div>
+                  
+                  <div class="score-metric-row">
+                    <div class="score-metric-info">
+                      <span class="score-metric-label">Material Recovery</span>
+                      <span class="score-metric-val" id="metric-recovery">95%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-fill" id="fill-recovery"></div></div>
+                  </div>
+                  
+                  <div class="score-metric-row">
+                    <div class="score-metric-info">
+                      <span class="score-metric-label">Safety Score</span>
+                      <span class="score-metric-val" id="metric-safety">80%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-fill" id="fill-safety"></div></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Resource Recovery Potential Card (Refinement 2) -->
+            <article class="bento-card recovery-potential-card">
+              <div class="card-header-clean">
+                <div class="card-title-group">
+                  <div class="card-title-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke-linecap="round"/><path d="M12 6V12L16 14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="card-title-clean">Resource Recovery</h3>
+                    <span class="card-subtitle-clean">Circular Potential metrics</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="recovery-stats-grid">
+                <div class="stat-row-premium">
+                  <div class="stat-label-wrap">
+                    <span class="stat-label-title">Recovery Potential</span>
+                    <span class="stat-label-desc">Calculated recyclability limit</span>
+                  </div>
+                  <span class="stat-value-highlight green" id="pot-recovery-rate">94.2%</span>
+                </div>
+
+                <div class="stat-row-premium">
+                  <div class="stat-label-wrap">
+                    <span class="stat-label-title">Economic Recovery</span>
+                    <span class="stat-label-desc">Maximum value captured</span>
+                  </div>
+                  <span class="stat-value-highlight cyan" id="pot-economic-val">₹680/kg</span>
+                </div>
+
+                <div class="stat-row-premium">
+                  <div class="stat-label-wrap">
+                    <span class="stat-label-title">Environmental Credit</span>
+                    <span class="stat-label-desc">CO2 offset calculation equivalent</span>
+                  </div>
+                  <span class="stat-value-highlight purple" id="pot-environmental-credit">4.2 kg</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Material Value Intelligence (Requirement 1) -->
+            <article class="bento-card value-intelligence-card">
+              <div class="card-header-clean">
+                <div class="card-title-group">
+                  <div class="card-title-icon">
+                    <svg viewBox="0 0 24 24"><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2m-6-4h10M17 16l4-4-4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="card-title-clean">Material Value Intelligence</h3>
+                    <span class="card-subtitle-clean">Real-time Commodity Pricing</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="financial-grid">
+                <div class="fin-metric-box">
+                  <span class="fin-label">Market Price</span>
+                  <span class="fin-value" id="val-market-value">₹650.00 / kg</span>
+                </div>
+                
+                <div class="fin-metric-box">
+                  <span class="fin-label">Market Demand</span>
+                  <span class="fin-indicator high" id="val-market-demand">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 15l7-7 7 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Very High
+                  </span>
+                </div>
+                
+                <div class="fin-metric-box">
+                  <span class="fin-label">Scarcity Index</span>
+                  <span class="fin-indicator critical" id="val-scarcity-level">High</span>
+                </div>
+
+                <div class="fin-metric-box">
+                  <span class="fin-label">Est. Recovery Value</span>
+                  <span class="fin-value" id="val-est-recovery">₹450 / kg</span>
+                </div>
+              </div>
+
+              <div class="trend-chart-container">
+                <span class="fin-label" style="position: absolute; top: 8px; left: 12px; font-size: 9px; z-index: 10;">Price Trend (6M)</span>
+                <svg class="sparkline-svg" viewBox="0 0 300 100" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="sparklineGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="var(--accent-cyan)" />
+                      <stop offset="100%" stop-color="var(--accent-cyan)" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <path id="sparkline-path" class="sparkline-path" d="M 0 80 Q 50 30 100 60 T 200 20 T 300 10" />
+                  <path id="sparkline-bg" class="sparkline-gradient" d="M 0 80 Q 50 30 100 60 T 200 20 T 300 10 L 300 100 L 0 100 Z" />
+                </svg>
+              </div>
+            </article>
+
+            <!-- Business Opportunity Section (Requirement 5) -->
+            <article class="bento-card business-opp-card">
+              <div class="card-header-clean">
+                <div class="card-title-group">
+                  <div class="card-title-icon">
+                    <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="card-title-clean">Business Opportunity</h3>
+                    <span class="card-subtitle-clean">Startup Material Intelligence</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="opportunity-box">
+                <div class="opp-primary-info">
+                  <div class="opp-title-wrap">
+                    <span class="opp-sub-label">Potential Upscaled Product</span>
+                    <span class="opp-val" id="opp-potential-product">Modular Storage Systems</span>
+                  </div>
+                  <div class="opp-score-badge">
+                    <span id="opp-score-num">82</span>
+                    <span class="opp-score-lbl">Score</span>
+                  </div>
+                </div>
+                
+                <div class="opp-metric-row">
+                  <span class="opp-metric-label">Market Opportunity</span>
+                  <span class="opp-metric-value" id="opp-market-opp">High Demand Segment</span>
+                </div>
+                
+                <div class="opp-metric-row">
+                  <span class="opp-metric-label">Estimated Profit Potential</span>
+                  <span class="opp-metric-value" id="opp-profit-pot">₹2,400 per modular unit</span>
+                </div>
+
+                <div class="opp-metric-row">
+                  <span class="opp-metric-label">Secondary Product Path</span>
+                  <span class="opp-metric-value" id="opp-sec-product">Acoustic Paneling</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Material Marketplace (Requirement 3, Refinement 4) -->
+            <article class="bento-card col-span-3">
+              <div class="card-header-clean">
+                <div class="card-title-group">
+                  <div class="card-title-icon">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2m15-10a4 4 0 1 1-8-0" stroke-linecap="round"/><path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75" stroke-linecap="round"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="card-title-clean">Resource Marketplace</h3>
+                    <span class="card-subtitle-clean">Circular B2B Raw Commodity Exchange</span>
+                  </div>
+                </div>
+                <span class="telemetry-badge cyan">6 Active Bids</span>
+              </div>
+              
+              <div class="marketplace-grid">
+                <!-- Potential Buyers List -->
+                <div class="marketplace-left">
+                  <span class="telemetry-title">Interested Corporate Buyers</span>
+                  <div class="buyers-list" id="buyers-render-list">
+                    <!-- Buyers injected dynamically -->
+                    <div class="buyer-row">
+                      <div class="buyer-identity">
+                        <div class="buyer-logo">🏢</div>
+                        <div class="buyer-details">
+                          <span class="buyer-name">Apex Advanced Materials</span>
+                          <span class="buyer-rating">⭐⭐⭐⭐⭐ 4.9</span>
+                        </div>
+                      </div>
+                      <div class="buyer-valuation">
+                        <span class="buyer-price">₹670 / kg</span>
+                        <span class="buyer-verified">Verified Buyer</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Collection services schedule -->
+                <div class="marketplace-right">
+                  <span class="telemetry-title">Logistics & Verification</span>
+                  <div class="collection-services-card">
+                    <div class="service-info">
+                      <div class="service-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke-linecap="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      </div>
+                      <div class="service-texts">
+                        <span class="service-name">Astra Logistics Core</span>
+                        <span class="service-meta" id="mkt-collection-services">Standard collection schedule within 24-48h</span>
+                      </div>
+                    </div>
+                    <button class="btn-primary" id="schedule-pickup-btn">
+                      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                      Initiate Resource Exchange
+                    </button>
+                    <button class="btn-secondary" id="direct-trade-btn">
+                      Request Direct Trade Inquiry
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+      </section>
+
+      <!-- GLOBAL EXCHANGE PAGE PLACEHOLDER -->
+      <section id="marketplace-page" class="page-section">
+        <header class="hero">
+          <div class="hero-content">
+            <span class="hero-tag">Circular Exchange</span>
+            <h1 class="hero-title">Global Commodity Market</h1>
+            <p class="hero-subtitle">Trade scrap material streams directly with certified high-yield circular manufacturing partners.</p>
+          </div>
+        </header>
+        <div class="placeholder-page">
+          <div class="placeholder-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10zM2 12h20" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Global Exchange Dashboard</h3>
+          <p class="hero-subtitle" style="max-width: 400px;">
+            Active commodities trading terminal is fully operational in the Resource Workspace scanner panel above. Detailed macro trading metrics will appear here in production.
+          </p>
+        </div>
+      </section>
+
+      <!-- CIRCULAR ANALYTICS PAGE PLACEHOLDER -->
+      <section id="analytics-page" class="page-section">
+        <header class="hero">
+          <div class="hero-content">
+            <span class="hero-tag">Macro Tracking</span>
+            <h1 class="hero-title">Circular Analytics</h1>
+            <p class="hero-subtitle">Monitor carbon offset data, material utilization, and circular scoring across your entire enterprise stream.</p>
+          </div>
+        </header>
+        <div class="placeholder-page">
+          <div class="placeholder-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Circular Analytics Hub</h3>
+          <p class="hero-subtitle" style="max-width: 400px;">
+            Detailed analytics reports, auditing protocols, and compliance standards will populate here for certified industrial streams.
+          </p>
+        </div>
+      </section>
+
+      <!-- DIY GUIDE PLACEHOLDER -->
+      <section id="diy-page" class="page-section">
+        <header class="hero">
+          <div class="hero-content">
+            <span class="hero-tag">Material Guide</span>
+            <h1 class="hero-title">Circular DIY Innovation Center</h1>
+            <p class="hero-subtitle">Transform detected resources at a micro-level with structured guides, safety blueprints, and instructions.</p>
+          </div>
+        </header>
+        <div class="placeholder-page">
+          <div class="placeholder-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Circular DIY Blueprint Hub</h3>
+          <p class="hero-subtitle" style="max-width: 400px;">
+            Detailed manuals on mechanical repurposing, material separation, and local secondary usage paths will appear here.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Camera Modal -->
+  <div id="camera-modal" class="camera-modal-overlay">
+    <div class="camera-modal-container">
+      <div class="camera-modal-header">
+        <span class="camera-modal-title">AI Material Lens Scanner</span>
+        <button id="close-camera-btn" class="close-modal-btn">&times;</button>
+      </div>
+      <div class="camera-viewfinder">
+        <video id="camera-stream" autoplay playsinline style="width: 100%; height: 100%; object-fit: cover; display: none;"></video>
+        <div id="camera-fallback" class="camera-viewfinder-fallback">
+          <div class="radar-scan-animation"></div>
+          <span id="camera-status-text">Connecting to Optical Lens Stream...</span>
+        </div>
+        <div class="viewfinder-grid"></div>
+        <div class="viewfinder-reticle"></div>
+      </div>
+      <div class="camera-modal-footer">
+        <p class="camera-tip">Align circular material inside the scan reticle</p>
+        <button id="capture-scan-btn" class="btn-primary" style="background-color: var(--text-primary); color: var(--bg-primary); width: auto;">
+          <svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:currentColor; vertical-align: middle; margin-right: 6px; display: inline-block;"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+          Capture & Analyze
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
